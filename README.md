@@ -1,6 +1,6 @@
 # CV Forge
 
-Generador de CVs con patron maestro/derivado. Un perfil maestro con toda tu experiencia profesional → infinitas versiones adaptadas a cada postulacion.
+Generador de CVs con patron maestro/derivado. Un perfil maestro con toda tu experiencia profesional → infinitas versiones adaptadas a cada postulación.
 
 ## Como funciona
 
@@ -12,20 +12,20 @@ profiles/tu_nombre.json        ← MAESTRO (toda tu experiencia en JSON)
        └── derivados/tu_nombre/creativo.json       → output/PDF
 ```
 
-1. **Maestro JSON** — Toda tu experiencia laboral, educacion, habilidades en un solo archivo
+1. **Maestro JSON** — Toda tu experiencia laboral, educación, habilidades en un solo archivo
 2. **Derivado JSON** — Filtros + objetivo laboral: que experiencia mostrar, que perfil enfatizar
 3. **`generate.py`** — Combina maestro + derivado → PDF con ReportLab
 
-## Caracteristicas
+## Características
 
 - **Text wrapping automatico** — Todo texto largo se ajusta dentro de los margenes sin cortarse
-- **Layout two-column** — Sidebar (perfil, habilidades, educacion) + columna principal (experiencia)
+- **Layout two-column** — Sidebar (perfil, habilidades, educación) + columna principal (experiencia)
 - **5 paletas de color** — Azul acero, cyan, verde tech, violeta creativo, gris profesional
 - **Footer automatico** — Pie de pagina personalizable
 - **Emojis en header** — Iconos de contacto (telefono, email)
 - **Multiplataforma** — Fuentes Noto Sans (libres), funciona en Windows/Mac/Linux
 
-## Instalacion
+## Instalación
 
 ```bash
 git clone https://github.com/johnbazooka/cv-forge.git
@@ -59,7 +59,7 @@ python generate.py demo fullstack_dev
 
 1. Copia `profiles/_TEMPLATE.json` → `profiles/tu_nombre.json`
 2. Llena con tu experiencia completa (este es tu maestro)
-3. Crea derivados en `derivados/tu_nombre/` para cada tipo de postulacion
+3. Crea derivados en `derivados/tu_nombre/` para cada tipo de postulación
 
 ### Ejemplo de derivado
 
@@ -72,7 +72,7 @@ python generate.py demo fullstack_dev
     "perfil_profesional": "Tu perfil adaptado a este rol...",
     "experiencias_incluir": ["empresa1_2025", "empresa2_2023"],
     "experiencias_ocultar": ["empresa3_2020"],
-    "habilidades_destacar": ["Atencion al cliente", "Gestion de caja"],
+    "habilidades_destacar": ["Atención al cliente", "Gestion de caja"],
     "layout": "two_col_sidebar",
     "paleta": "azul_acero"
   }
@@ -81,10 +81,10 @@ python generate.py demo fullstack_dev
 
 ## Layouts
 
-| Layout | Descripcion |
+| Layout | Descripción |
 |--------|-------------|
 | `single_col` | Una columna, experiencia arriba, habilidades abajo |
-| `two_col_sidebar` | Sidebar 30% (perfil, habilidades, educacion, idiomas) + columna 70% (experiencia) |
+| `two_col_sidebar` | Sidebar 30% (perfil, habilidades, educación, idiomas) + columna 70% (experiencia) |
 
 ## Paletas de color
 
@@ -114,7 +114,7 @@ fonts/
 ## Stack
 
 - **Python 3.11+**
-- **ReportLab** — Generacion de PDFs
+- **ReportLab** — Generación de PDFs
 - **JSON** — Base de datos (sin dependencias externas)
 
 ## Changelog
@@ -122,14 +122,14 @@ fonts/
 ### v3.1 — Junio 2026
 - Text wrapping automatico en todas las secciones
 - Footer personalizable
-- Sidebar optimizado a 30% para mas espacio en experiencia
+- Sidebar optimizado a 30% para más espacio en experiencia
 - 5 paletas de color (cyan_krgn nueva)
 - Font sizes e interlineado ajustados para maxima densidad legible
 - Emojis restaurados en header
 - Fuentes Noto Sans incluidas en el repo
 
 ### v3.0 — Mayo 2026
-- Version inicial: maestro/derivado, single_col, two_col_sidebar
+- Versión inicial: maestro/derivado, single_col, two_col_sidebar
 - Paleta azul_acero
 - ReportLab PDF generation
 
